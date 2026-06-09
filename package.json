@@ -39,6 +39,6 @@
     "postcss": "^8.5.8",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.6"
   }
 }
